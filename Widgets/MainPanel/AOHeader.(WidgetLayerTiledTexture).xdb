@@ -10,9 +10,9 @@
 		<LeftX>83</LeftX>
 		<MiddleX>128</MiddleX>
 		<RightX>83</RightX>
-		<TopY>51</TopY>
+		<TopY>64</TopY>
 		<MiddleY>0</MiddleY>
-		<BottomY>13</BottomY>
+		<BottomY>0</BottomY>
 	</Layout>
 	<layoutTypeX>WIDGET_LAYER_TILED_LAYOUT_TYPE_SCALED</layoutTypeX>
 	<layoutTypeY>WIDGET_LAYER_TILED_LAYOUT_TYPE_SCALED</layoutTypeY>
